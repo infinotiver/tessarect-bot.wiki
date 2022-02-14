@@ -1,1 +1,1 @@
-Support server : https://discord.gg/avpet3NjTE
+Support Us by Voting | Inviting | Spreading the word about Tessarect
