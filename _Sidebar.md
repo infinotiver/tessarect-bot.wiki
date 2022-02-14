@@ -1,1 +1,1 @@
-Tessarect
+Tessarect discord bot's wiki | This will help in hosting your own tessarect clone and much more 
