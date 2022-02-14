@@ -1,1 +1,0 @@
-Do it on your risk as `requirements.txt` doesnt works use replit ( I suggest)
