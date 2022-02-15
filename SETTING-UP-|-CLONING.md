@@ -13,8 +13,16 @@ $ git clone https://github.com/prakarsh17/tessarect-bot/
 ```
 Do this in your editor 's shell 
 Doing this will clone all the files from this repo to your editor you can save it  on your desktop if you arent using a online editor like Replit
+After you press enter something like this should happen(example)
+```
+$ git clone https://github.com/prakarsh17/tessarect-bot/
+> Cloning into `Spoon-Knife`...
+> remote: Counting objects: 10, done.
+> remote: Compressing objects: 100% (8/8), done.
+> remove: Total 10 (delta 1), reused 10 (delta 1)
+> Unpacking objects: 100% (10/10), done.
 
-
-
+```
+It is just example files name etc. can be different
 
 
